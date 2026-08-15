@@ -1,5 +1,8 @@
+
+
 # ESG-system
 * 深圳国际金融科技大赛---小试牛刀团队
+* 开发框架：Django
 ## 首页
 <img src="https://github.com/barrygyl/ESG-system/blob/master/SHOW/%E9%A6%96%E9%A1%B5.png" width="40%">
 
